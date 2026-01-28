@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Question importante 💖</title>
+    <style>
+        body {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            font-family: Arial, sans-serif;
+            background: #ffe6eb;
+            text-align: center;
+        }
+
+        h1 {
+            margin-bottom: 30px;
+        }
+
+        button {
+            padding: 15px 30px;
+            font-size: 20px;
+            margin: 10px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        #yes {
+            background-color: #4CAF50;
+            color: white;
+            font-size: 20px;
+        }
+
+        #no {
+            background-color: #f44336;
+            color: white;
+            font-size: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Veux-tu sortir avec moi ? 💕</h1>
+
+    <div>
+        <button id="yes" onclick="yesClick()">OUI</button>
+        <button id="no" onclick="noClick()">NON</button>
+    </div>
+
+    <script>
+        let yesSize = 20;
+        let noSize = 20;
+
+        function noClick() {
+            yesSize += 10;
+            noSize -= 5;
+
+            document.getElementById("yes").style.fontSize = yesSize + "px";
+            document.getElementById("no").style.fontSize = noSize + "px";
+
+            if (noSize <= 5) {
+                document.getElementById("no").style.display = "none";
+            }
+        }
+
+        function yesClick() {
+            document.body.innerHTML = "<h1>💖 J’ai su que tu dirais OUI 😍 💖</h1>";
+        }
+    </script>
+
+</body>
+</html>
